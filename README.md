@@ -1,67 +1,69 @@
-<div align="center">
-  <a href="https://github.com/ArbizuAldoAlberto">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2F81F7&center=true&vCenter=true&width=480&lines=Hola%2C+soy+Aldo+Arbizu+%F0%9F%91%8B;Product+Engineer+%26+Mobile+Dev;Especialista+en+React+Native;Arquitecto+Offline-First+%26+DeFi" alt="Typing SVG" />
-  </a>
-</div>
+# Aldo Alberto Arbizu
 
-<div align="center">
-  <h3>🚀 Transformando ideas complejas en productos de software de alta resiliencia</h3>
-  
-  <p>
-    <em>"Desarrollo software robusto enfocado en la rentabilidad de negocio, la seguridad y el rendimiento real en el terreno."</em>
-  </p>
+**Desarrollador Full-Stack, Automatización e Inteligencia Artificial · Sistemas Offline-First & AgTech**  
+*Full-Stack, Automation & Applied AI Developer · Offline-First Systems & SRE (Argentina, GMT-3)*
 
-  <a href="https://www.linkedin.com/in/aldo-alberto-arbizu/">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:arbizualdoalberto@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contactar-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-aldoarbizu.com-0F172A?style=flat-square)](https://aldoarbizu.com)
+[![Arbizu Labs](https://img.shields.io/badge/B2B_Hub-arbizulabs.com-1E3A8A?style=flat-square)](https://arbizulabs.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-aldo--alberto--arbizu-0A66C2?style=flat-square)](https://www.linkedin.com/in/aldo-alberto-arbizu/)
+[![Email](https://img.shields.io/badge/Email-arbizualdoalberto%40gmail.com-334155?style=flat-square)](mailto:arbizualdoalberto@gmail.com)
 
 ---
 
-### 👨‍💻 Sobre mí
+### 🧭 Perfil Híbrido / Executive Summary
 
-Soy un **Product Engineer** especializado en **Desarrollo Mobile (React Native)** y sistemas **Offline-First**. Lo que me diferencia es mi capacidad para alinear código de alto rendimiento con objetivos de negocio y experiencia en campo, gracias a un sólido background en Ventas, Ciberseguridad e IoT/3D.
+Diseño y opero **software resiliente en producción** (web, mobile Offline-First, automatización e integración de Inteligencia Artificial y Deep Learning) respaldado por experiencia real en **control operativo, gestión de inventarios y sector agropecuario** desde **San Carlos de Bolívar, Buenos Aires (GMT-3)**.
 
-Fundador de **Arbizu Labs**, diseño soluciones tecnológicas para resolver problemas críticos: desde conectividad rural inestable hasta herramientas DeFi descentralizadas.
+> **🇬🇧 English Summary (Async / Technical Collaboration):**  
+> Full-Stack & Mobile Systems Developer focused on **TypeScript, React/Next.js, React Native, Node.js, PostgreSQL/Supabase RLS, SQLite WAL, n8n automation, applied LLM integrations (Claude/Gemini), and Python Deep Learning (UTN)**. Founder of **Arbizu Labs**, shipping fault-tolerant offline-first applications and 24/7 Linux VPS services. **Availability:** Full-time remote B2B (flexible start date, GMT-3). **English:** Technical reading, writing & async documentation (Spanish native).
 
 ---
 
-### 🛠️ Tech Stack & Herramientas
+### 🏗️ Sistemas Verificables en Producción / Flagship Production Systems
 
-| Área | Tecnologías |
+| Sistema | Dominio & Propósito Real | Arquitectura & Stack Verificado | Enlace en Vivo |
+| :--- | :--- | :--- | :--- |
+| **AgroMarket Pro** | Plataforma agroindustrial **Offline-First** para acopio, control de stock de insumos, remitos, simulación térmica FLIR y fletes compartidos. | `React Native` · `Next.js` · `TypeScript` · `SQLite WAL` · `Supabase RLS` · `n8n` | [arbizulabs.com](https://arbizulabs.com) |
+| **SentinelOS** | Plataforma de telemetría operativa, supervisión concurrente de procesos y auditoría móvil de seguridad con coordenadas GPS y QR cifrado. | `Next.js App Router` · `React` · `TypeScript` · `SQLite WAL` · `GPS/QR` | [aldoarbizu.com](https://aldoarbizu.com) |
+| **TitanFlow** | Motor algorítmico 24/7 no-custodial en Linux VPS con streaming WebSocket persistente, ejecución sub-40ms y watchdogs SRE deterministas. | `Node.js` · `TypeScript` · `CCXT` · `WebSockets` · `SQLite WAL` · `Docker` · `PM2` | [titanflow.aldoarbizu.com](https://titanflow.aldoarbizu.com) |
+| **Diplomatura IA & Deep Learning (UTN)** | Notebooks e integración de visión por computadora y NLP en Python (Perceptrón NumPy, MobileNetV2, Keras y Robertuito). | `Python` · `NumPy` · `Keras` · `MobileNetV2` · `NLP Robertuito` | [Diplomatura-IA---UTN](https://github.com/ArbizuAldoAlberto/Diplomatura-IA---UTN) |
+| **EcoConnect & MakerPrint P2P** | Panel multi-tenant de telemetría IoT LoRaWAN (Supabase RLS) + app móvil Kotlin que cotiza impresión 3D con la API de IA Gemini. | `TypeScript` · `Supabase RLS` · `LoRaWAN` · `Kotlin` · `Gemini API` · `Blender` | [aldoarbizu.com](https://aldoarbizu.com) |
+
+```mermaid
+flowchart LR
+    Field["Campo / Operación Offline (React Native + SQLite WAL)"] -->|Sync Oportunista| Cloud["Backend & Seguridad Multi-Tenant (Node.js · PostgreSQL · Supabase RLS)"]
+    Cloud --> Auto["Automatización & IA (n8n · Claude / Gemini APIs · Python Deep Learning)"]
+    Cloud --> Ops["Infraestructura 24/7 (Linux VPS · Docker · Nginx · SRE Watchdogs)"]
+```
+
+---
+
+### ⚙️ Stack Técnico Verificado / Core Technical Stack
+
+| Capa | Tecnologías en Producción |
 | :--- | :--- |
-| **Mobile & Web** | ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white) |
-| **Lenguajes** | ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) |
-| **Backend & Cloud** | ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white) |
-| **DevOps & Infra** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![PM2](https://img.shields.io/badge/PM2-2B037A?style=flat-square&logo=pm2&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) |
-| **Diseño, 3D & IoT** | ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) |
+| **Frontend & Mobile** | `TypeScript` · `JavaScript (ES2024+)` · `React 19` · `Next.js (App Router)` · `React Native (Expo & CLI)` · `Tailwind CSS` · `Kotlin` |
+| **Backend & Datos** | `Node.js` · `Express` · `REST & WebSockets` · `PostgreSQL` · `Supabase (Auth, RLS, Edge Functions)` · `SQLite (WAL Mode)` · `Firebase` |
+| **Automatización, IA & DL** | `Integración LLM (Claude, Gemini)` · `Python (NumPy, Keras, MobileNetV2, NLP Robertuito)` · `n8n` · `Playwright` |
+| **Infraestructura & Seguridad** | `Linux (Debian/Ubuntu)` · `Docker` · `Nginx` · `PM2` · `Cloudflare Zero Trust` · `OWASP` · `Ciberseguridad Aplicada (UNGS)` |
+| **Operaciones, Agro & 3D** | `Control de Stock (+800 SKU, 0% desvío)` · `Excel Avanzado / SQL` · `Técnico Agropecuario (EAS Del Valle)` · `Drones` · `Blender / Impresión 3D` |
 
 ---
 
-### 🚀 Proyectos Destacados (Arbizu Labs)
+### 🎓 Formación & Diferencial Operativo
 
-* ⚡ **[TitanFlow](https://arbizulabs.com/products/titanflow):** Bot de trading algorítmico DeFi optimizado para DEXs en Base L2, Polygon y Ethereum con alertas WebSocket en tiempo real.
-* 🏦 **[Aureus](https://arbizulabs.com/products/aureus):** Dashboard multi-chain para tracking de portfolios DeFi y yield optimization integrado con The Graph.
-* 🛡️ **Sentinel OS:** Prototipo móvil y plataforma web para geolocalización de rondas y auditoría de seguridad física en tiempo real.
-* 🚜 **AgroMarket Pro:** Plataforma conceptual de gestión de inventarios y silos bajo estrategia *Offline-First* enfocada en el sector agrícola.
-* ⚙️ **Prototipado Físico & Maker:** Modelado paramétrico 3D en Blender e impresión 3D (Hellbot Magna 2) para el desarrollo de repuestos de hardware personalizados.
-
----
-
-### 🛡️ Ciberseguridad & Buenas Prácticas
-* **OWASP Mobile:** Aplicación activa del estándar de seguridad para proteger aplicaciones de intrusiones y vulnerabilidades comunes.
-* **SecDevOps:** Prácticas estrictas de manejo seguro de claves de API y despliegue controlado en contenedores productivos.
+* **Diplomatura en Inteligencia Artificial y Deep Learning** — Universidad Tecnológica Nacional (`UTN — CRUB Bolívar`, Programa Puentes, 2026) · [Repositorio Público](https://github.com/ArbizuAldoAlberto/Diplomatura-IA---UTN)
+* **Diplomatura en Gestión de la Ciberseguridad** — Universidad Nacional de General Sarmiento (`UNGS`, 2025)
+* **Diplomatura en Nuevas Tecnologías** — Universidad Tecnológica Nacional (`UTN Regional Córdoba`, 2022)
+* **Analista en TIC & Ciencias Agrarias** — Universidad Nacional de La Plata (`UNLP`)
+* **Técnico en Producción Agropecuaria** — Escuela Agrotécnica Salesiana (`EAS "Del Valle"`, 2011)
+* **Operación Real Comprobable:** Gestión de inventario de `+800` artículos con `0%` de desvío, arqueos diarios de caja con `0%` de error, auditoría operativa con `+60` ingresos semanales (GPS/QR) y reducción del `40%` en tiempos administrativos mediante automatización con `n8n`.
 
 ---
 
-### 💼 ¿Listo para trabajar juntos?
+### 🤝 Contacto & Disponibilidad / Contact & Availability
 
-Busco colaborar con equipos de alto rendimiento y proyectos exigentes donde la resiliencia y la velocidad de ejecución técnica sean clave.
-
-* **Especialidad:** Aplicaciones móviles Offline-First, Integraciones de IA y MVPs de rápida iteración.
-* **Intereses:** FinTech/DeFi, AgTech, Seguridad Informática y automatizaciones avanzadas (n8n).
-
-[**¡Hablemos en LinkedIn!**](https://www.linkedin.com/in/aldo-alberto-arbizu/)
+* **Disponibilidad:** Full-time con **incorporación a convenir** *(Full-time remote B2B — flexible start date, GMT-3)* para equipos remotos en español (AR/LATAM), colaboración técnica asíncrona internacional o proyectos estratégicos en **San Carlos de Bolívar y zona**.
+* **Webs en vivo:** [aldoarbizu.com](https://aldoarbizu.com) · [arbizulabs.com](https://arbizulabs.com)
+* **LinkedIn:** [linkedin.com/in/aldo-alberto-arbizu](https://www.linkedin.com/in/aldo-alberto-arbizu/)
+* **Contacto directo:** [arbizualdoalberto@gmail.com](mailto:arbizualdoalberto@gmail.com) · WhatsApp `+54 9 2314 489197`
